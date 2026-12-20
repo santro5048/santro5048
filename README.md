@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Santhosh S 👋
 
-<!--
-**santro5048/santro5048** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-Year B.Tech Information Technology Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Interested in Software Development.
+- Learning Python and Java.
+- Exploring Web Development.
+- Interested in building real-world projects.
+- Passionate about learning new technologies.
+
+## 🛠️ Technical Skills
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+## 🎯 Career Goal
+To become a skilled Software Developer and build useful software solutions.
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/santhosh-s-825500428/
+- Email: santrosanthosh518@gmail.com
+- Portfolio: Add your portfolio link here.
